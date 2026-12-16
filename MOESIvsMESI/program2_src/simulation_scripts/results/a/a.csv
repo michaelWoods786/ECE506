@@ -1,0 +1,5 @@
+trace,protocol,cache2cache,memory_reads,memory_transactions,reads,writes,bus_rds
+streamcluster_simlarge_cleaned,MESI,303002,203911,352323,35920812,22291659,201375
+streamcluster_simlarge_cleaned,MESIF,358062,148851,297263,35920812,22291659,201375
+swaptions_medium_cleaned,MESI,6812609,41298732,68945802,518192165,147440692,19065588
+swaptions_medium_cleaned,MESIF,11536537,36574804,64221874,518192165,147440692,19065588

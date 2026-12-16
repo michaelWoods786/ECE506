@@ -1,0 +1,43 @@
+trace,block_bytes,category,blocks,pct_blocks,pct_accesses,pct_writes
+streamcluster_simlarge_cleaned,32,"private, read-only",83,0.0,3.2,0.0
+streamcluster_simlarge_cleaned,32,"private, written",280693,99.9,88.9,96.1
+streamcluster_simlarge_cleaned,32,"shared, read-only",5,0.0,0.0,0.0
+streamcluster_simlarge_cleaned,32,"shared, one writer (producer-consumer)",76,0.0,1.6,0.7
+streamcluster_simlarge_cleaned,32,"shared, several writers (migratory / false sharing)",83,0.0,6.4,3.2
+streamcluster_simlarge_cleaned,32,"blocks with a write handoff",83,0.0,,
+streamcluster_simlarge_cleaned,32,"total write handoffs",248390,,,
+streamcluster_simlarge_cleaned,64,"private, read-only",59,0.0,3.2,0.0
+streamcluster_simlarge_cleaned,64,"private, written",140363,99.9,49.3,67.9
+streamcluster_simlarge_cleaned,64,"shared, read-only",3,0.0,0.0,0.0
+streamcluster_simlarge_cleaned,64,"shared, one writer (producer-consumer)",63,0.0,39.6,28.2
+streamcluster_simlarge_cleaned,64,"shared, several writers (migratory / false sharing)",83,0.1,7.9,3.9
+streamcluster_simlarge_cleaned,64,"blocks with a write handoff",83,0.1,,
+streamcluster_simlarge_cleaned,64,"total write handoffs",248391,,,
+streamcluster_simlarge_cleaned,128,"private, read-only",38,0.1,3.2,0.0
+streamcluster_simlarge_cleaned,128,"private, written",70188,99.8,32.7,47.3
+streamcluster_simlarge_cleaned,128,"shared, read-only",3,0.0,0.0,0.0
+streamcluster_simlarge_cleaned,128,"shared, one writer (producer-consumer)",40,0.1,39.6,28.2
+streamcluster_simlarge_cleaned,128,"shared, several writers (migratory / false sharing)",81,0.1,24.5,24.5
+streamcluster_simlarge_cleaned,128,"blocks with a write handoff",81,0.1,,
+streamcluster_simlarge_cleaned,128,"total write handoffs",248376,,,
+swaptions_medium_cleaned,32,"private, read-only",200,0.8,0.0,0.0
+swaptions_medium_cleaned,32,"private, written",2238,9.4,0.2,0.6
+swaptions_medium_cleaned,32,"shared, read-only",949,4.0,26.9,0.0
+swaptions_medium_cleaned,32,"shared, one writer (producer-consumer)",1100,4.6,5.0,0.7
+swaptions_medium_cleaned,32,"shared, several writers (migratory / false sharing)",19352,81.2,67.9,98.7
+swaptions_medium_cleaned,32,"blocks with a write handoff",19352,81.2,,
+swaptions_medium_cleaned,32,"total write handoffs",3738642,,,
+swaptions_medium_cleaned,64,"private, read-only",113,0.9,0.0,0.0
+swaptions_medium_cleaned,64,"private, written",984,8.1,0.1,0.5
+swaptions_medium_cleaned,64,"shared, read-only",493,4.1,26.9,0.0
+swaptions_medium_cleaned,64,"shared, one writer (producer-consumer)",517,4.3,3.6,0.5
+swaptions_medium_cleaned,64,"shared, several writers (migratory / false sharing)",9988,82.6,69.4,99.1
+swaptions_medium_cleaned,64,"blocks with a write handoff",9988,82.6,,
+swaptions_medium_cleaned,64,"total write handoffs",3462090,,,
+swaptions_medium_cleaned,128,"private, read-only",64,1.0,0.0,0.0
+swaptions_medium_cleaned,128,"private, written",480,7.7,0.1,0.4
+swaptions_medium_cleaned,128,"shared, read-only",262,4.2,26.3,0.0
+swaptions_medium_cleaned,128,"shared, one writer (producer-consumer)",201,3.2,1.1,0.3
+swaptions_medium_cleaned,128,"shared, several writers (migratory / false sharing)",5194,83.8,72.5,99.4
+swaptions_medium_cleaned,128,"blocks with a write handoff",5194,83.8,,
+swaptions_medium_cleaned,128,"total write handoffs",3317664,,,
